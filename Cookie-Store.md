@@ -9,7 +9,7 @@ https://youtu.be/CZyl2AetdHA
 ### Fin du CRUD sur NodeJs 
 https://youtu.be/-2HTs_MhD54
 
-### Initialisation du front React - affichage de toute les recettes 
+### Initialisation du front React - affichage de toutes les recettes 
 coming soon
 
 ### React - ajout de recette dans la bdd 
