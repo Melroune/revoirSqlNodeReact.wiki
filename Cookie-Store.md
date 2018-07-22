@@ -13,6 +13,6 @@ https://youtu.be/-2HTs_MhD54
 https://youtu.be/2WSxufQYSVI
 
 ### React - ajout de recette dans la bdd 
-coming soon en cour de montage 
+https://youtu.be/Y936XxRsQ9k
 
 La suite arrivera sous peu !!
