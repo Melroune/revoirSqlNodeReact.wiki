@@ -10,7 +10,7 @@ https://youtu.be/CZyl2AetdHA
 https://youtu.be/-2HTs_MhD54
 
 ### Initialisation du front React - affichage de toutes les recettes 
-coming soon en cour de montage 
+https://youtu.be/2WSxufQYSVI
 
 ### React - ajout de recette dans la bdd 
 coming soon en cour de montage 
